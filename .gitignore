@@ -1,0 +1,18 @@
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Dossiers de construction (créés par PyInstaller)
+build/
+dist/
+*.spec
+
+# Environnements virtuels
+venv/
+env/
+
+# Fichiers logs
+*.log
+
+# Ton icône (Optionnel : tu peux l'enlever de cette liste si tu veux la partager)
+# Mais on garde icon.ico sur le repo pour que les gens puissent compiler.
